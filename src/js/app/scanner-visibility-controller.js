@@ -16,8 +16,8 @@ export function createScannerVisibilityController({ tabsEl, cameraScannerEl }) {
     );
   }
 
-  function handleTabShow(evt) {
-    const tabId = evt.detail.tabId;
+  function handleTabChange(evt) {
+    const tabId = evt.detail.currentTab.id;
 
     if (tabId === 'cameraTab') {
       dispatchCameraScannerVisibilityChange(cameraScannerEl, {
@@ -48,11 +48,11 @@ export function createScannerVisibilityController({ tabsEl, cameraScannerEl }) {
     });
   }
 
-  tabsEl.addEventListener('a-tab-show', handleTabShow);
+  tabsEl.addEventListener('tab-change', handleTabChange);
   document.addEventListener('visibilitychange', handleDocumentVisibilityChange);
 
   return function destroyScannerVisibilityController() {
-    tabsEl.removeEventListener('a-tab-show', handleTabShow);
+    tabsEl.removeEventListener('tab-change', handleTabChange);
     document.removeEventListener('visibilitychange', handleDocumentVisibilityChange);
   };
 }

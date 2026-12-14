@@ -60,12 +60,12 @@
     "workbox-cli": "~7.4.0"
   },
   "dependencies": {
-    "@georapbox/a-tab-group": "~2.4.1",
     "@georapbox/alert-element": "~2.0.1",
     "@georapbox/clipboard-copy-element": "~3.0.2",
     "@georapbox/files-dropzone-element": "~3.0.2",
     "@georapbox/modal-element": "~2.0.1",
-    "@georapbox/resize-observer-element": "~2.0.1",
+    "@georapbox/resize-observer-element": "~3.0.0",
+    "@georapbox/tab-group": "~1.0.0",
     "@georapbox/web-share-element": "~3.1.1",
     "barcode-detector": "~3.0.8",
     "idb-keyval": "~6.2.2"

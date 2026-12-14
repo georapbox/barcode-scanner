@@ -10,7 +10,7 @@ function getRequiredElement(selector, root = document) {
 
 export function getAppElements() {
   return {
-    tabsEl: getRequiredElement('a-tab-group'),
+    tabsEl: getRequiredElement('tab-group'),
 
     cameraScannerEl: getRequiredElement('camera-scanner'),
     cameraScannerResultsEl: getRequiredElement('#cameraScannerResults'),

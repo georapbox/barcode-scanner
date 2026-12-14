@@ -370,7 +370,7 @@ class CameraScanner extends HTMLElement {
     );
     this.#playVideoButtonEl.addEventListener('click', this.#handlePlayVideo);
     this.resizeObserverEl.addEventListener(
-      'resize-observer:resize',
+      'resize-observer-change',
       this.#handleVideoCaptureResize
     );
     this.#videoCaptureEl.addEventListener('video-capture-play', this.#handleVideoCapturePlay, {
@@ -388,7 +388,7 @@ class CameraScanner extends HTMLElement {
     );
     this.#playVideoButtonEl.removeEventListener('click', this.#handlePlayVideo);
     this.resizeObserverEl.removeEventListener(
-      'resize-observer:resize',
+      'resize-observer-change',
       this.#handleVideoCaptureResize
     );
     this.#videoCaptureEl.removeEventListener('video-capture-play', this.#handleVideoCapturePlay, {
