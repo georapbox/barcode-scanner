@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang=en><meta charset=UTF-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width, initial-scale=1.0"><title>Barcode &amp; QR code Scanner</title><meta name=description content="A Progressive Web Application (PWA) that scans barcodes of various formats, using the Barcode Detection API."><link rel="icon shortcut" href=favicon.a05bdb0a.ico><link rel=apple-touch-icon href=apple-touch-icon.f40613a5.png><link rel=manifest href=manifest.webmanifest><meta name=theme-color content=#212529><meta name=color-scheme content="light dark"><link rel=stylesheet href=barcode-scanner.5cc76a34.css><body>
+<!DOCTYPE html><html lang=en><meta charset=UTF-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width, initial-scale=1.0"><title>Barcode &amp; QR code Scanner</title><meta name=description content="A Progressive Web Application (PWA) that scans barcodes of various formats, using the Barcode Detection API."><link rel="icon shortcut" href=favicon.a05bdb0a.ico><link rel=apple-touch-icon href=apple-touch-icon.f40613a5.png><link rel=manifest href=manifest.webmanifest><meta name=theme-color content=#212529><meta name=color-scheme content="light dark"><link rel=stylesheet href=barcode-scanner.4ed67bfd.css><body>
   <noscript>
     <div class="noscript">
       JavaScript is required to properly view this site.
@@ -27,28 +27,28 @@
   </header>
 
   <div class=container>
-    <a-tab-group no-scroll-controls no-tab-cycling>
-      <a-tab role=heading id=cameraTab>
+    <tab-group no-tab-cycling tablist-label="Barcode scanning method">
+      <tab-trigger id=cameraTab>
         <svg xmlns:xmlns=http://www.w3.org/2000/svg width=1.625em height=1.625em fill=currentColor viewBox="0 0 16 16" aria-hidden=true><path d="M0 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H9.269c.144.162.33.324.531.475a6.785 6.785 0 0 0 .907.57l.014.006.003.002A.5.5 0 0 1 10.5 13h-5a.5.5 0 0 1-.224-.947l.003-.002.014-.007a4.473 4.473 0 0 0 .268-.148 6.75 6.75 0 0 0 .639-.421c.2-.15.387-.313.531-.475H2a2 2 0 0 1-2-2V6Zm2-1a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1H2Z"/><path d="M8 6.5a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm-2 1a2 2 0 1 1 4 0 2 2 0 0 1-4 0Zm7 0a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0Z"/></svg>
         <span>Use webcam</span>
-      </a-tab>
+      </tab-trigger>
 
-      <a-tab-panel id=cameraPanel>
+      <tab-panel id=cameraPanel>
         <camera-scanner></camera-scanner>
         <div class=camera-scanner-instructions>Align barcode in the center of the frame.</div>
         <div class=results id=cameraScannerResults></div>
-      </a-tab-panel>
+      </tab-panel>
 
-      <a-tab role=heading id=fileTab>
+      <tab-trigger id=fileTab>
         <svg width=1.125em height=1.125em viewBox="0 0 21 21" version=1.1 xmlns:xmlns=http://www.w3.org/2000/svg xmlns:xlink=http://www.w3.org/1999/xlink aria-hidden=true><g stroke=none stroke-width=1 fill=none fill-rule=evenodd><g transform="translate(-850.000000, -2681.000000)"><g transform="translate(100.000000, 2626.000000)"><g transform="translate(748.000000, 54.000000)"><g><polygon id=Path points="0 0 24 0 24 24 0 24"/><path d="M10.21,16.83 L12.96,13.29 L16.5,18 L5.5,18 L8.25,14.47 L10.21,16.83 Z M20,4 L23,4 L23,6 L20,6 L20,8.99 L18,8.99 L18,6 L15,6 L15,4 L18,4 L18,1 L20,1 L20,4 Z M18,20 L18,10 L20,10 L20,20 C20,21.1 19.1,22 18,22 L4,22 C2.9,22 2,21.1 2,20 L2,6 C2,4.9 2.9,4 4,4 L14,4 L14,6 L4,6 L4,20 L18,20 Z" fill=currentColor /><path d="M16.5,18 L5.5,18 L8.25,14.47 L10.21,16.83 L12.96,13.29 L16.5,18 Z M17,7 L14,7 L14,6 L4,6 L4,20 L18,20 L18,10 L17,10 L17,7 Z"/></g></g></g></g></g></svg>
         <span>Use image</span>
-      </a-tab>
+      </tab-trigger>
 
-      <a-tab-panel id=filePanel>
+      <tab-panel id=filePanel>
         <file-scanner></file-scanner>
         <div class=results id=fileScannerResults></div>
-      </a-tab-panel>
-    </a-tab-group>
+      </tab-panel>
+    </tab-group>
   </div>
 
   <footer class=app-footer>
@@ -133,6 +133,6 @@
   </modal-element>
 
   <script src=barcode-scanner.a8d9809c.js type=module></script>
-  <script src=barcode-scanner.78eb559e.js type=module></script>
+  <script src=barcode-scanner.29a52c05.js type=module></script>
 
 
