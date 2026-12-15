@@ -41,7 +41,6 @@
   --select-arrow: var(--select-arrow-light);
 
   accent-color: var(--accent);
-  scrollbar-gutter: stable;
 }
 
 @media (prefers-color-scheme: dark) {
